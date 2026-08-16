@@ -45,10 +45,12 @@ Gemini Enterprise • Agentic AI • AI-enabled enterprise applications
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST%20APIs-02569B?style=flat-square)
 
-### 🤖 AI
+### 🤖 AI Tools & Technologies
 ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=google&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square&logo=openai&logoColor=white)
+![OpenCode](https://img.shields.io/badge/OpenCode-111827?style=flat-square)
 ![AI Agents](https://img.shields.io/badge/Agentic%20AI-111827?style=flat-square)
-
 ---
 
 ## 🎯 My Engineering Focus
